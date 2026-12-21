@@ -1,0 +1,10 @@
+# датасет скачивается ноутбуком при запуске
+data/
+# архив графиков, который ноутбук скачивает из Colab
+images.zip
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.DS_Store

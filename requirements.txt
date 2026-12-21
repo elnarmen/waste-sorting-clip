@@ -1,0 +1,11 @@
+transformers
+torch
+huggingface_hub
+gradio
+pillow
+numpy
+pandas
+matplotlib
+scikit-learn
+tqdm
+jupyter
